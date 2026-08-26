@@ -1,16 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>GIET University | Redesign</title>
+    <title>GIET University | Shape Your Future</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
+
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap"
         rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
@@ -18,134 +20,368 @@
 
 <body>
 
+    <!-- ANIMATED BACKGROUND -->
+    <div class="background-animation">
+
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+
+        <div class="grid-bg"></div>
+
+    </div>
+
+
     <!-- NAVBAR -->
+
     <header class="navbar">
 
-        <div class="logo">
-            <h2>GIET<span>U</span></h2>
-            <p>GIET UNIVERSITY</p>
-        </div>
+        <a href="#home" class="logo">
+
+            <div class="logo-mark">
+                G
+            </div>
+
+            <div>
+                <h2>GIET<span>U</span></h2>
+                <p>GIET UNIVERSITY</p>
+            </div>
+
+        </a>
+
 
         <nav class="nav-links">
+
             <a href="#home">Home</a>
             <a href="#programs">Programs</a>
             <a href="#admissions">Admissions</a>
             <a href="#campus">Campus Life</a>
             <a href="#placements">Placements</a>
+
         </nav>
+
 
         <a href="#admissions" class="apply-btn">
             Apply Now
         </a>
 
+
+        <button class="menu-btn" id="menuBtn">
+            ☰
+        </button>
+
     </header>
 
 
-    <!-- HERO SECTION -->
+    <!-- HERO -->
+
     <section class="hero" id="home">
 
-        <div class="hero-content">
 
-            <p class="hero-tag">
+        <!-- LEFT SIDE -->
+
+        <div class="hero-content reveal">
+
+            <div class="hero-tag">
+                <span class="pulse"></span>
                 ADMISSIONS OPEN 2026
-            </p>
+            </div>
+
 
             <h1>
-                Shape Your Future.
+                Shape Your
                 <br>
-                <span>Build Your Tomorrow.</span>
+
+                <span class="gradient-text">
+                    Future Beyond
+                </span>
+
+                <br>
+
+                Limits.
             </h1>
 
+
             <p class="hero-description">
-                Discover world-class programs, vibrant campus life,
-                innovation and opportunities that prepare you for
-                the future.
+
+                Discover a world of knowledge, innovation and
+                opportunities designed to transform your ideas
+                into impact.
+
             </p>
+
 
             <div class="hero-buttons">
 
                 <a href="#programs" class="primary-btn">
-                    Explore Programs →
+
+                    Explore Programs
+
+                    <span>→</span>
+
                 </a>
 
-                <a href="#admissions" class="secondary-btn">
-                    Apply Now
+
+                <a href="#campus" class="secondary-btn">
+
+                    Explore Campus
+
                 </a>
+
+            </div>
+
+
+            <!-- STATS -->
+
+            <div class="hero-stats">
+
+                <div>
+
+                    <h3>50+</h3>
+
+                    <p>Programs</p>
+
+                </div>
+
+
+                <div>
+
+                    <h3>100+</h3>
+
+                    <p>Innovations</p>
+
+                </div>
+
+
+                <div>
+
+                    <h3>∞</h3>
+
+                    <p>Possibilities</p>
+
+                </div>
 
             </div>
 
         </div>
 
 
+        <!-- RIGHT 3D VISUAL -->
+
         <div class="hero-visual">
 
-            <div class="university-card">
 
-                <div class="card-icon">🎓</div>
+            <div class="floating-card card-small card-one">
 
-                <h3>GIET University</h3>
+                <div class="mini-icon">🚀</div>
+
+                <div>
+
+                    <strong>Innovation</strong>
+
+                    <p>Build the future</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="floating-card card-small card-two">
+
+                <div class="mini-icon">💼</div>
+
+                <div>
+
+                    <strong>Career</strong>
+
+                    <p>Industry ready</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- MAIN 3D CARD -->
+
+            <div class="university-card" id="tiltCard">
+
+
+                <div class="card-glow"></div>
+
+
+                <div class="top-line">
+
+                    <span class="status-dot"></span>
+
+                    FUTURE CAMPUS
+
+                </div>
+
+
+                <div class="graduation-icon">
+
+                    🎓
+
+                </div>
+
+
+                <h2>
+                    GIET
+                    <span>University</span>
+                </h2>
+
 
                 <p>
                     Learn. Innovate. Achieve.
                 </p>
 
+
+                <div class="card-footer">
+
+                    <div class="student-avatar">
+                        👩‍🎓
+                    </div>
+
+                    <span>
+                        Your journey starts here
+                    </span>
+
+                </div>
+
             </div>
+
+
+            <div class="ring ring-1"></div>
+
+            <div class="ring ring-2"></div>
+
 
         </div>
 
     </section>
 
 
-    <!-- QUICK ACCESS SECTION -->
-    <section class="quick-access">
+    <!-- QUICK ACCESS -->
 
-        <div class="quick-card">
-            <div class="quick-icon">🎓</div>
+    <section class="quick-access reveal">
+
+
+        <a href="#programs" class="quick-card tilt-element">
+
+            <div class="quick-icon">
+                🎓
+            </div>
+
             <div>
+
                 <h3>Explore Programs</h3>
-                <p>Find the right course for your future.</p>
-            </div>
-        </div>
 
-        <div class="quick-card">
-            <div class="quick-icon">📝</div>
+                <p>
+                    Find your perfect path
+                </p>
+
+            </div>
+
+            <span class="arrow">
+                →
+            </span>
+
+        </a>
+
+
+        <a href="#admissions" class="quick-card tilt-element">
+
+            <div class="quick-icon">
+                📝
+            </div>
+
             <div>
+
                 <h3>Admissions</h3>
-                <p>Start your journey with GIET.</p>
-            </div>
-        </div>
 
-        <div class="quick-card">
-            <div class="quick-icon">🏫</div>
+                <p>
+                    Start your journey
+                </p>
+
+            </div>
+
+            <span class="arrow">
+                →
+            </span>
+
+        </a>
+
+
+        <a href="#campus" class="quick-card tilt-element">
+
+            <div class="quick-icon">
+                🏫
+            </div>
+
             <div>
+
                 <h3>Campus Life</h3>
-                <p>Discover life beyond classrooms.</p>
-            </div>
-        </div>
 
-        <div class="quick-card">
-            <div class="quick-icon">💼</div>
-            <div>
-                <h3>Placements</h3>
-                <p>Build your career with confidence.</p>
+                <p>
+                    Experience more
+                </p>
+
             </div>
-        </div>
+
+            <span class="arrow">
+                →
+            </span>
+
+        </a>
+
+
+        <a href="#placements" class="quick-card tilt-element">
+
+            <div class="quick-icon">
+                💼
+            </div>
+
+            <div>
+
+                <h3>Placements</h3>
+
+                <p>
+                    Build your career
+                </p>
+
+            </div>
+
+            <span class="arrow">
+                →
+            </span>
+
+        </a>
+
 
     </section>
 
 
-    <!-- PROGRAMS SECTION -->
-    <section class="programs section" id="programs">
+    <!-- PROGRAMS -->
 
-        <div class="section-heading">
+    <section class="section programs" id="programs">
 
-            <p class="section-tag">ACADEMICS</p>
 
-            <h2>Find the Right Program for You</h2>
+        <div class="section-heading reveal">
+
+            <p class="section-tag">
+                ACADEMICS
+            </p>
+
+            <h2>
+                Explore Your
+                <span>Possibilities</span>
+            </h2>
 
             <p>
-                Explore opportunities designed to match your passion
-                and career goals.
+
+                Choose a learning path designed around
+                your ambitions and future goals.
+
             </p>
 
         </div>
@@ -153,111 +389,211 @@
 
         <div class="program-grid">
 
-            <div class="program-card">
-                <div class="program-icon">🎓</div>
-                <h3>Undergraduate</h3>
+
+            <div class="program-card tilt-element reveal">
+
+                <div class="program-number">
+                    01
+                </div>
+
+                <div class="program-icon">
+                    🎓
+                </div>
+
+                <h3>
+                    Undergraduate
+                </h3>
+
                 <p>
-                    Build strong foundations for your career.
+                    Build a strong foundation and discover
+                    your potential.
                 </p>
-                <a href="#">Explore Programs →</a>
+
+                <a href="#">
+                    Explore →
+                </a>
+
             </div>
 
 
-            <div class="program-card">
-                <div class="program-icon">📚</div>
-                <h3>Postgraduate</h3>
+            <div class="program-card featured tilt-element reveal">
+
+                <div class="popular-tag">
+                    POPULAR
+                </div>
+
+                <div class="program-number">
+                    02
+                </div>
+
+                <div class="program-icon">
+                    📚
+                </div>
+
+                <h3>
+                    Postgraduate
+                </h3>
+
                 <p>
-                    Advance your knowledge and expertise.
+                    Advance your expertise and unlock
+                    new opportunities.
                 </p>
-                <a href="#">Explore Programs →</a>
+
+                <a href="#">
+                    Explore →
+                </a>
+
             </div>
 
 
-            <div class="program-card">
-                <div class="program-icon">🔬</div>
-                <h3>Research</h3>
+            <div class="program-card tilt-element reveal">
+
+                <div class="program-number">
+                    03
+                </div>
+
+                <div class="program-icon">
+                    🔬
+                </div>
+
+                <h3>
+                    Research
+                </h3>
+
                 <p>
-                    Innovate, discover and create an impact.
+                    Explore, experiment and innovate
+                    beyond boundaries.
                 </p>
-                <a href="#">Explore Programs →</a>
+
+                <a href="#">
+                    Explore →
+                </a>
+
             </div>
+
 
         </div>
 
     </section>
 
 
-    <!-- WHY GIET SECTION -->
-    <section class="why-giet section">
+    <!-- WHY GIET -->
 
-        <div class="section-heading">
+    <section class="section why-giet">
 
-            <p class="section-tag">WHY GIET?</p>
 
-            <h2>More Than Just a University</h2>
+        <div class="section-heading reveal">
 
-            <p>
-                An environment where learning, innovation and
-                opportunities come together.
+            <p class="section-tag">
+                WHY GIET?
             </p>
+
+            <h2>
+                Designed For Your
+                <span>Future</span>
+            </h2>
 
         </div>
 
 
         <div class="feature-grid">
 
-            <div class="feature-card">
-                <div class="feature-icon">📖</div>
-                <h3>Quality Education</h3>
+
+            <div class="feature-card reveal">
+
+                <div class="feature-icon">
+                    📖
+                </div>
+
+                <h3>
+                    Learn
+                </h3>
+
                 <p>
-                    Learn through academic excellence and practical experience.
+                    Develop knowledge through meaningful
+                    learning experiences.
                 </p>
+
             </div>
 
 
-            <div class="feature-card">
-                <div class="feature-icon">🔬</div>
-                <h3>Innovation & Research</h3>
+            <div class="feature-card reveal">
+
+                <div class="feature-icon">
+                    💡
+                </div>
+
+                <h3>
+                    Innovate
+                </h3>
+
                 <p>
-                    Explore new ideas and develop innovative solutions.
+                    Transform creative ideas into
+                    impactful solutions.
                 </p>
+
             </div>
 
 
-            <div class="feature-card">
-                <div class="feature-icon">💼</div>
-                <h3>Career Opportunities</h3>
+            <div class="feature-card reveal">
+
+                <div class="feature-icon">
+                    🌍
+                </div>
+
+                <h3>
+                    Connect
+                </h3>
+
                 <p>
-                    Prepare yourself for the professional world.
+                    Build connections beyond
+                    the classroom.
                 </p>
+
             </div>
 
 
-            <div class="feature-card">
-                <div class="feature-icon">🌱</div>
-                <h3>Campus Experience</h3>
+            <div class="feature-card reveal">
+
+                <div class="feature-icon">
+                    🚀
+                </div>
+
+                <h3>
+                    Achieve
+                </h3>
+
                 <p>
-                    Learn, connect and grow beyond the classroom.
+                    Prepare for opportunities and
+                    a successful career.
                 </p>
+
             </div>
+
 
         </div>
 
     </section>
 
 
-    <!-- ADMISSIONS SECTION -->
-    <section class="admissions section" id="admissions">
+    <!-- ADMISSIONS -->
 
-        <div class="section-heading">
+    <section class="section admissions" id="admissions">
 
-            <p class="section-tag">ADMISSIONS</p>
 
-            <h2>Your Journey Starts Here</h2>
+        <div class="section-heading reveal">
+
+            <p class="section-tag">
+                ADMISSIONS
+            </p>
+
+            <h2>
+                Your Journey
+                <span>Starts Here</span>
+            </h2>
 
             <p>
-                A simple path from discovering your program
-                to joining the GIET community.
+                Four simple steps towards your future.
             </p>
 
         </div>
@@ -265,125 +601,271 @@
 
         <div class="admission-steps">
 
-            <div class="step">
-                <span>01</span>
-                <h3>Explore</h3>
-                <p>Discover programs that match your interests.</p>
+
+            <div class="step reveal">
+
+                <div class="step-number">
+                    01
+                </div>
+
+                <h3>
+                    Explore
+                </h3>
+
+                <p>
+                    Find your ideal program.
+                </p>
+
             </div>
 
-            <div class="step">
-                <span>02</span>
-                <h3>Check Eligibility</h3>
-                <p>Understand the requirements for your program.</p>
+
+            <div class="step reveal">
+
+                <div class="step-number">
+                    02
+                </div>
+
+                <h3>
+                    Check
+                </h3>
+
+                <p>
+                    Review eligibility requirements.
+                </p>
+
             </div>
 
-            <div class="step">
-                <span>03</span>
-                <h3>Apply Online</h3>
-                <p>Submit your application easily.</p>
+
+            <div class="step reveal">
+
+                <div class="step-number">
+                    03
+                </div>
+
+                <h3>
+                    Apply
+                </h3>
+
+                <p>
+                    Submit your application online.
+                </p>
+
             </div>
 
-            <div class="step">
-                <span>04</span>
-                <h3>Join GIET</h3>
-                <p>Begin your academic journey with us.</p>
+
+            <div class="step reveal">
+
+                <div class="step-number">
+                    04
+                </div>
+
+                <h3>
+                    Join
+                </h3>
+
+                <p>
+                    Begin your GIET journey.
+                </p>
+
             </div>
+
 
         </div>
 
-        <div class="center-button">
-            <button class="primary-btn">
-                Start Your Application →
-            </button>
+
+        <div class="center-button reveal">
+
+            <a href="#" class="primary-btn">
+
+                Start Application →
+
+            </a>
+
         </div>
 
     </section>
 
 
-    <!-- CAMPUS SECTION -->
-    <section class="campus section" id="campus">
+    <!-- CAMPUS -->
 
-        <div class="section-heading">
+    <section class="section campus" id="campus">
 
-            <p class="section-tag">CAMPUS LIFE</p>
 
-            <h2>Experience Life at GIET</h2>
+        <div class="section-heading reveal">
 
-            <p>
-                Discover a campus where education, activities
-                and experiences come together.
+            <p class="section-tag">
+                CAMPUS LIFE
             </p>
+
+            <h2>
+                Beyond The
+                <span>Classroom</span>
+            </h2>
 
         </div>
 
 
         <div class="campus-grid">
 
-            <div class="campus-card large-card">
-                <h3>Student Life</h3>
-                <p>Clubs, events and unforgettable experiences.</p>
+
+            <div class="campus-card large-card reveal">
+
+                <div class="campus-overlay"></div>
+
+                <div class="campus-content">
+
+                    <span>
+                        01
+                    </span>
+
+                    <h3>
+                        Student Life
+                    </h3>
+
+                    <p>
+                        Clubs, events and experiences.
+                    </p>
+
+                </div>
+
             </div>
 
-            <div class="campus-card">
-                <h3>Sports</h3>
-                <p>Stay active and grow as a team.</p>
+
+            <div class="campus-card reveal">
+
+                <div class="campus-overlay"></div>
+
+                <div class="campus-content">
+
+                    <span>
+                        02
+                    </span>
+
+                    <h3>
+                        Sports
+                    </h3>
+
+                    <p>
+                        Energy and teamwork.
+                    </p>
+
+                </div>
+
             </div>
 
-            <div class="campus-card">
-                <h3>Innovation</h3>
-                <p>Transform ideas into possibilities.</p>
+
+            <div class="campus-card reveal">
+
+                <div class="campus-overlay"></div>
+
+                <div class="campus-content">
+
+                    <span>
+                        03
+                    </span>
+
+                    <h3>
+                        Innovation
+                    </h3>
+
+                    <p>
+                        Ideas into reality.
+                    </p>
+
+                </div>
+
             </div>
+
 
         </div>
 
     </section>
 
 
-    <!-- PLACEMENTS SECTION -->
+    <!-- PLACEMENTS -->
+
     <section class="placements" id="placements">
 
-        <div class="placements-content">
+
+        <div class="placement-orb"></div>
+
+
+        <div class="placements-content reveal">
 
             <p class="section-tag light-tag">
                 CAREERS & PLACEMENTS
             </p>
 
             <h2>
-                Your Career Starts Here.
+                From Campus
+                <span>To Career.</span>
             </h2>
 
             <p>
-                Build skills, gain industry exposure and prepare
-                for opportunities beyond graduation.
+
+                Develop skills, connect with opportunities
+                and prepare for your professional future.
+
             </p>
 
             <a href="#" class="primary-btn">
+
                 Explore Placements →
+
             </a>
 
         </div>
+
 
     </section>
 
 
     <!-- FINAL CTA -->
+
     <section class="final-cta">
 
-        <h2>Ready to Build Your Future?</h2>
 
-        <p>
-            Take the first step towards your next chapter.
-        </p>
+        <div class="cta-glow"></div>
 
-        <div class="hero-buttons">
 
-            <a href="#admissions" class="primary-btn">
-                Apply Now →
-            </a>
+        <div class="reveal">
 
-            <a href="#programs" class="secondary-btn">
-                Explore Programs
-            </a>
+            <p class="section-tag">
+                YOUR FUTURE
+            </p>
+
+            <h2>
+                Ready To Create
+                <br>
+
+                <span>
+                    Your Story?
+                </span>
+            </h2>
+
+            <p>
+
+                Take the first step towards your next chapter.
+
+            </p>
+
+
+            <div class="hero-buttons">
+
+                <a href="#admissions" class="primary-btn">
+
+                    Apply Now →
+
+                </a>
+
+
+                <a href="#programs" class="secondary-btn">
+
+                    Explore Programs
+
+                </a>
+
+            </div>
 
         </div>
 
@@ -391,11 +873,15 @@
 
 
     <!-- FOOTER -->
+
     <footer>
+
 
         <div class="footer-logo">
 
-            <h2>GIET<span>U</span></h2>
+            <h2>
+                GIET<span>U</span>
+            </h2>
 
             <p>
                 Learn. Innovate. Achieve.
@@ -403,9 +889,14 @@
 
         </div>
 
+
         <p class="copyright">
-            © 2026 GIET University Redesign | WebCraft Competition
+
+            © 2026 GIET University Redesign
+            | WebCraft Competition
+
         </p>
+
 
     </footer>
 
@@ -413,4 +904,5 @@
     <script src="script.js"></script>
 
 </body>
+
 </html>
