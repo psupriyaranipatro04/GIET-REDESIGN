@@ -14,9 +14,6 @@ menuBtn.addEventListener("click", () => {
 });
 
 
-
-
-
 // ==============================
 // SCROLL REVEAL ANIMATION
 // ==============================
