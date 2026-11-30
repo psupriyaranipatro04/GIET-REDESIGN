@@ -20,7 +20,6 @@ menuBtn.addEventListener("click", () => {
 const revealElements =
     document.querySelectorAll(".reveal");
 
-
 const revealOnScroll = () => {
 
     revealElements.forEach((element) => {
