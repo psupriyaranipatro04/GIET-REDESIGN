@@ -16,7 +16,6 @@ menuBtn.addEventListener("click", () => {
 // ==============================
 // SCROLL REVEAL ANIMATION
 // ==============================
-
 const revealElements =
     document.querySelectorAll(".reveal");
 
