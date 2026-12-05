@@ -12,7 +12,6 @@ menuBtn.addEventListener("click", () => {
     navLinks.classList.toggle("active");
 
 });
-
 // ==============================
 // SCROLL REVEAL ANIMATION
 // ==============================
