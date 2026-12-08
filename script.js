@@ -36,9 +36,6 @@ const revealOnScroll = () => {
 
         }
 
-
-
-        
     });
 
 };
