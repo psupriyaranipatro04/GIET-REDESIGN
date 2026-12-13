@@ -226,6 +226,8 @@ a {
     transition: 0.3s;
 }
 
+
+
 .apply-btn:hover {
     transform: translateY(-3px) scale(1.03);
 }
