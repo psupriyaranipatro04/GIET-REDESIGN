@@ -33,10 +33,7 @@ const revealOnScroll = () => {
         if (elementTop < windowHeight - 100) {
 
             element.classList.add("active");
-
-
-
-            
+   
         }
 
     });
