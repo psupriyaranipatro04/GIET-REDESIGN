@@ -34,6 +34,9 @@ const revealOnScroll = () => {
 
             element.classList.add("active");
 
+
+
+            
         }
 
     });
