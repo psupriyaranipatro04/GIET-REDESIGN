@@ -45,8 +45,6 @@ window.addEventListener(
     revealOnScroll
 );
 
-
-
 revealOnScroll();
 
 // ==============================
